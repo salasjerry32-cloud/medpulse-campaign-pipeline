@@ -1,0 +1,32 @@
+[
+  {
+    "campaign_id": "MP-2027-Q1-PA",
+    "core_offer": "Live 30-Minute Webinar: Cutting Prior-Auth Denials",
+    "proof_points": "2026 CMS payer-rule checklist; denial-appeal turnaround benchmarks",
+    "pricing_or_terms": "Free registration; includes downloadable Prior-Auth Audit Checklist",
+    "fulfillment_window": "Webinar: Feb 18, 2027, 12:00 PM CT; replay sent 24h post-event",
+    "compliance_notes": "HIPAA-safe language; no guaranteed reimbursement percentages",
+    "target_segment": "Revenue Cycle Directors (Mid-Market Hospitals)",
+    "status": "Ready for Draft"
+  },
+  {
+    "campaign_id": "MP-2027-Q1-CS",
+    "core_offer": "Downloadable Guide: 5 Billing Audit Errors Clinics Miss",
+    "proof_points": "Common coding mismatch patterns; self-audit checklist",
+    "pricing_or_terms": "Free PDF download; no credit card required",
+    "fulfillment_window": "Immediate delivery via email upon form submit",
+    "compliance_notes": "No patient data (PHI) examples; educational only",
+    "target_segment": "Practice Managers (Multi-Specialty Clinics)",
+    "status": "Ready for Draft"
+  },
+  {
+    "campaign_id": "MP-2027-Q2-UPD",
+    "core_offer": "Product Update: Automated Claim-Status Alerts",
+    "proof_points": "Real-time payer status dashboard; exportable CSV log",
+    "pricing_or_terms": "Included at no extra cost for existing Professional-tier accounts",
+    "fulfillment_window": "Live rollout begins April 6, 2027",
+    "compliance_notes": "Do not claim guaranteed claim approval speed",
+    "target_segment": "RevOps Analysts",
+    "status": "Draft"
+  }
+]
